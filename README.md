@@ -1,8 +1,7 @@
-# Meus pets · Cuidados e adoção
+# Meus pets - Cuidados e adoção
 
 Aplicativo para celular com cadastro e entrada por e-mail e senha, dono associado aos pets, ficha pública opcional por tag, cadastro privado de pets, histórico de peso em gráfico, carteira de vacinação e lembretes. O administrador pode consultar usuários e pets, editar a ONG e o Instagram para todo o aplicativo e adicionar, editar ou excluir animais de exemplo da vitrine. Contas comuns não têm essas permissões.
 
-Consulte [a documentação do aplicativo](docs/mobile-app.md) para fluxos, persistência, validação e limites desta versão.
 
 O projeto preserva o banco D1, o armazenamento R2 e as migrações anteriores. Use o pnpm fixado em package.json; o build segue o fluxo do Sites.
 
