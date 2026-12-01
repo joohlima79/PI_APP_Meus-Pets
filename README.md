@@ -16,7 +16,3 @@ Os lembretes incluem um teste de som e vibração com o app aberto e exportaçã
 Execute também `node tests/admin.integration.mjs` para verificar permissões, cadastros, ONG, vitrine e calendário. As verificações locais não comprovam entrega real de e-mail ou alerta em um celular.
 
 Os donos podem excluir os próprios lembretes em Cuidados, com confirmação. A exclusão não afeta vacinas ou pesagens; cópias exportadas devem ser removidas também do calendário.
-
-## Relatório TCP/IP (3º ciclo)
-
-O relatório técnico, os diagramas e os scripts de evidência estão em `docs/relatorio-tcpip/` e `docs/evidencias/`. O endpoint público `GET /api/health` mostra o protocolo HTTP, a versão do TLS e o estado do banco para apoiar as evidências. Veja `ESTRUTURA-VSCODE.md`. Verificação completa: `pnpm run check`.
