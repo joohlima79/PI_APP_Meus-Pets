@@ -1,0 +1,2 @@
+import { PawPrint } from "lucide-react";
+export default function MissingTag() { return <main className="public-tag-page"><span className="tag-brand"><PawPrint /> Identificação do pet</span><section className="public-tag-card tag-unavailable"><h1>Ficha indisponível.</h1><p>Esta tag não foi ativada ou o responsável desativou o compartilhamento.</p><a className="public-contact-button" href="/">Entrar na minha conta</a></section></main>; }

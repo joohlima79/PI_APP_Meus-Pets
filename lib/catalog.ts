@@ -1,0 +1,12 @@
+export type CatalogPet = { id:string; name:string; species:string; breed:string; age:string; sex:string; size:string; image:string; position:string; personality:string; description:string; credit:string; source:string; version:number };
+export const catalog: CatalogPet[] = [
+  {id:"demo-nina",name:"Nina",species:"CAO",age:"3 anos",sex:"Fêmea",size:"Porte médio",image:"/pets/caramel-dog.jpg",position:"50% 57%",personality:"Companhia para todos os dias",description:"Um perfil de exemplo para você conhecer o aplicativo. Imagine uma companheira tranquila, que adora ficar por perto e descobrir novos caminhos com você.",credit:"Ruby Schmank",source:"https://unsplash.com/photos/brown-short-coated-medium-sized-dog-da8AOsJ2exs"},
+  {id:"demo-chico",name:"Chico",species:"GATO",age:"2 anos",sex:"Macho",size:"Porte pequeno",image:"/pets/tabby-cat.jpg",position:"50% 45%",personality:"Curioso de carteirinha",description:"Este é um perfil ilustrativo. Um cantinho aconchegante, uma janela segura e tempo para brincar combinariam com a história que você pode imaginar para ele.",credit:"Welcome",source:"https://unsplash.com/photos/brown-tabby-cat-in-tilt-shift-lens-omgGyoQgPh0"},
+  {id:"demo-bento",name:"Bento",species:"CAO",age:"2 anos",sex:"Macho",size:"Porte médio",image:"/pets/black-white-dog.jpg",position:"47% 50%",personality:"Alegria que contagia",description:"Perfil de demonstração do aplicativo. Um amigo para passeios, brincadeiras e uma rotina com bastante companhia. Os dados são fictícios e não representam um anúncio do projeto.",credit:"Laura Roberts",source:"https://unsplash.com/photos/a-happy-dog-is-lying-in-the-grass-xqZhXVHDQ10"},
+].map(p => ({ ...p, breed: "Sem raça definida", version: 1 }));
+export type Pet = {id:string;name:string;species:string;breed:string;ageMonths:number|null;weightGrams:number|null;weightDate:string|null;photo:boolean;tag:string;tagEnabled:boolean;createdAt:string};
+export type Care = {id:string;petId:string;petName:string;kind:"WEIGHT"|"VACCINE"|"REMINDER";title:string;date:string;value:number|null;nextAt:string|null;frequency:number|null;active:number;createdAt:string};
+export type Interest = {id:string;petId:string;createdAt:string};
+export type Guardian = {name:string;phone:string;email:string;sharePhone:boolean;shareEmail:boolean};
+export type Organization = {name:string;instagram:string;description:string;contact:string};
+export type AppData = {catalog:CatalogPet[];isAdmin:boolean;pets:Pet[];care:Care[];interests:Interest[];guardian:Guardian|null;organization:Organization|null};

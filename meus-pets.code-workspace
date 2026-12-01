@@ -1,0 +1,4 @@
+{
+  "folders": [{ "path": ".", "name": "Meus Pets (PI)" }],
+  "settings": { "files.exclude": { "**/node_modules": true, "**/.sites-runtime": true, "**/.wrangler": true }, "markdown.preview.breaks": true }
+}

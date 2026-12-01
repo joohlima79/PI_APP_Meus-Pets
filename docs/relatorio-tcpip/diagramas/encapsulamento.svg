@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" font-family="Arial, Helvetica, sans-serif" font-size="13">
+  <rect width="960" height="430" fill="#ffffff"/>
+  <text x="480" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">Figura 2 — Encapsulamento de um login (POST /api/auth/login) nas cinco camadas</text>
+  <g font-weight="bold" fill="#1f2937">
+    <text x="20" y="80">5 · Aplicação</text><text x="20" y="145">4 · Transporte</text>
+    <text x="20" y="210">3 · Rede</text><text x="20" y="275">2 · Enlace</text><text x="20" y="340">1 · Física</text>
+  </g>
+  <g font-size="11" fill="#6b7280">
+    <text x="20" y="96">mensagem</text><text x="20" y="161">segmento</text>
+    <text x="20" y="226">pacote</text><text x="20" y="291">quadro</text><text x="20" y="356">bits / sinal</text>
+  </g>
+  <!-- app -->
+  <rect x="150" y="55" width="790" height="46" rx="6" fill="#fff3ec" stroke="#f15a24" stroke-width="2"/>
+  <text x="545" y="75" text-anchor="middle" fill="#1f2937">HTTP/2 · POST /api/auth/login · Content-Type: application/json · Origin</text>
+  <text x="545" y="92" text-anchor="middle" fill="#374151">corpo JSON: {"email": …, "password": …}  (protegido por TLS)</text>
+  <!-- transport -->
+  <rect x="150" y="120" width="130" height="46" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+  <text x="215" y="140" text-anchor="middle" fill="#1f2937">Cabeçalho TCP</text>
+  <text x="215" y="156" text-anchor="middle" font-size="11" fill="#374151">porta → 443</text>
+  <rect x="280" y="120" width="660" height="46" rx="6" fill="#fff3ec" stroke="#f15a24" stroke-width="2"/>
+  <text x="610" y="148" text-anchor="middle" fill="#1f2937">TLS (registros cifrados) + dados HTTP/2</text>
+  <!-- network -->
+  <rect x="150" y="185" width="130" height="46" rx="6" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="215" y="205" text-anchor="middle" fill="#1f2937">Cabeçalho IP</text>
+  <text x="215" y="221" text-anchor="middle" font-size="11" fill="#374151">IPs origem → destino</text>
+  <rect x="280" y="185" width="660" height="46" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+  <text x="610" y="213" text-anchor="middle" fill="#1f2937">segmento TCP</text>
+  <!-- link -->
+  <rect x="150" y="250" width="130" height="46" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="215" y="270" text-anchor="middle" fill="#1f2937">Cabeçalho MAC</text>
+  <text x="215" y="286" text-anchor="middle" font-size="11" fill="#374151">MACs origem → destino</text>
+  <rect x="280" y="250" width="600" height="46" rx="6" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="580" y="278" text-anchor="middle" fill="#1f2937">pacote IP</text>
+  <rect x="880" y="250" width="60" height="46" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="910" y="278" text-anchor="middle" fill="#1f2937">FCS</text>
+  <!-- phys -->
+  <rect x="150" y="315" width="790" height="46" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  <text x="545" y="335" text-anchor="middle" fill="#1f2937">0101 1100 1010 … modulados em ondas de rádio (Wi-Fi 2,4/5 GHz), pulsos elétricos (UTP)</text>
+  <text x="545" y="352" text-anchor="middle" fill="#374151">ou pulsos de luz (fibra) até o roteador e o provedor</text>
+  <text x="20" y="400" font-size="12" fill="#374151">Cada camada acrescenta seu cabeçalho na ida (encapsulamento) e o remove no destino (desencapsulamento). Valores de portas/IPs variam a cada conexão.</text>
+</svg>

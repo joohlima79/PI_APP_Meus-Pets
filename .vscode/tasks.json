@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Instalar dependências", "type": "shell", "command": "pnpm install --frozen-lockfile" },
+    { "label": "Rodar app (dev)", "type": "shell", "command": "pnpm dev", "isBackground": true, "problemMatcher": [] },
+    { "label": "Checar tipos + testes", "type": "shell", "command": "pnpm run check", "group": "test" },
+    { "label": "Coletar evidências (Windows)", "type": "shell", "command": "powershell -ExecutionPolicy Bypass -File docs/evidencias/coletar-evidencias.ps1" },
+    { "label": "Coletar evidências (Linux/macOS)", "type": "shell", "command": "bash docs/evidencias/coletar-evidencias.sh" }
+  ]
+}

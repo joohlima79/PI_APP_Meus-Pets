@@ -1,0 +1,207 @@
+.guardian-card { display:flex; align-items:center; gap:16px; padding:22px; border:1px solid #dce5d4; border-radius:20px; background:#f0f5e9; margin:0 0 24px; }
+.guardian-avatar { display:grid; place-items:center; width:54px; height:54px; border-radius:18px; background:#dce9cd; color:#476b35; flex-shrink:0; }
+.guardian-avatar svg { width:27px; height:27px; }
+.guardian-card>div { flex:1; min-width:0; }
+.guardian-card p { font-size:14px; color:#697d5a; margin:0 0 3px; }
+.guardian-card h2 { font-size:22px; line-height:1.3; font-weight:700; overflow-wrap:anywhere; }
+.guardian-card div>span { display:block; font-size:14px; color:#6d7e61; margin-top:5px; line-height:1.5; }
+.guardian-edit { border-radius:12px; min-height:44px; font-size:14px; padding:10px 14px; background:white; }
+.pet-owner-association { padding:12px 14px; border-radius:12px; background:#eef4e5; color:#59704a; font-size:14px; line-height:1.5; }
+.sharing-options { padding:17px; border-radius:16px; background:#f1f5e9; }
+.sharing-options h3 { display:flex; align-items:center; gap:8px; font-weight:700; font-size:16px; }
+.sharing-options p { font-size:14px; color:#6b7c5f; line-height:1.6; margin:10px 0 13px; }
+.setting-switch { display:flex; align-items:center; justify-content:space-between; gap:18px; padding:13px 0; font-size:16px; cursor:pointer; line-height:1.5; }
+.setting-switch>span { display:flex; align-items:center; gap:8px; }
+.setting-switch [data-slot=switch] { flex-shrink:0; min-width:36px; }
+.setting-switch+.setting-switch { border-top:1px solid #dbe5ce; }
+.tag-owner-preview { display:flex; gap:11px; align-items:center; padding:17px 0; border-bottom:1px solid #e0e7d8; margin-top:5px; }
+.tag-owner-preview>span { flex:1; min-width:0; }
+.tag-owner-preview strong { display:block; font-size:18px; overflow-wrap:anywhere; }
+.tag-owner-preview small { margin:0; font-size:14px; color:#6d8061; }
+.tag-owner-preview button { width:42px; height:42px; display:grid; place-items:center; background:white; border-radius:12px; border:1px solid #dce4d1; }
+.tag-box .tag-owner-preview { gap:11px; }
+.tag-settings .setting-switch { border-bottom:1px solid #e0e7d8; font-weight:700; }
+.tag-settings .tag-buttons { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.tag-settings .tag-contact-flags { display:flex; flex-wrap:wrap; gap:7px; margin:10px 0 17px; }
+.tag-contact-flags span { display:flex; align-items:center; gap:4px; padding:5px 8px; border-radius:7px; background:#e9f2e0; color:#4d7436; font-size:12px; }
+.pet-health-links { display:grid; gap:10px; margin-bottom:18px; }
+.pet-health-links button { display:flex; align-items:center; gap:12px; padding:16px; background:white; border:1px solid #dce5d3; border-radius:15px; font-size:16px; font-weight:700; text-align:left; }
+.pet-health-links button>svg:first-child { color:#6d8a4e; width:22px; }
+.pet-health-links button>svg:last-child { margin-left:auto; }
+.replace-organization { display:flex; align-items:center; gap:10px; border:1px solid #d8e3ce; background:#f0f6e8; border-radius:13px; padding:14px; color:#456837; text-align:left; font-size:14px; }
+.replace-organization span { flex:1; }
+.field textarea { width:100%; min-width:0; resize:vertical; font:400 16px/1.5 "Trebuchet MS",Arial,sans-serif; border:1px solid #d7dfce; background:white; border-radius:12px; padding:12px; color:#304828; }
+.instagram-input { width:100%; display:flex; border:1px solid #d7dfce; border-radius:12px; background:white; overflow:hidden; }
+.instagram-input input { width:100%; min-width:0; background:transparent; height:48px; padding:11px 12px; font-size:16px; font-weight:400; }
+.instagram-input button { min-width:44px; min-height:44px; display:grid; place-items:center; color:#b15332; }
+.field-hint { color:#6f7f64; font-size:14px; font-weight:400; line-height:1.5; margin:0; }
+.remove-organization { width:100%; color:#aa4324; min-height:44px; white-space:normal; font-size:14px; }
+.organization-description { white-space:pre-line; overflow-wrap:anywhere; }
+.organization-contact { padding:20px 23px; border:1px solid #dee7d5; border-radius:17px; background:white; margin-top:22px; }
+.organization-contact strong { font-size:16px; }
+.organization-contact p { font-size:16px; color:#6c7e60; margin-top:7px; overflow-wrap:anywhere; white-space:pre-line; }
+.project-panel .section-heading h1 { font-size:36px; overflow-wrap:anywhere; }
+.project-feature h2 { overflow-wrap:anywhere; }
+.project-feature .instagram-button { max-width:100%; overflow-wrap:anywhere; white-space:normal; }
+.health-dashboard { margin-bottom:36px; min-width:0; }
+.health-pet-picker { display:flex; gap:13px; align-items:center; margin-bottom:21px; }
+.health-pet-picker>img,.health-pet-picker>.photo-placeholder { width:58px; height:58px; border-radius:17px; object-fit:cover; flex-shrink:0; }
+.health-pet-picker>div { min-width:0; }
+.health-pet-picker label { display:block; font-size:14px; color:#77866b; margin-bottom:3px; }
+.health-pet-picker [data-slot=select-trigger] { min-height:38px; height:auto; padding:3px 0; font-size:21px; font-weight:700; border:0; background:transparent; box-shadow:none; color:#284f32; max-width:100%; }
+.health-tabs { display:flex; height:52px; width:100%; border:1px solid #dce5d3; background:#f0f4e8; border-radius:16px; gap:6px; padding:5px; margin-bottom:20px; }
+.health-tabs button { min-height:40px; flex:1; border:0; border-radius:12px; color:#718260; font-size:16px; font-weight:700; gap:9px; }
+.health-tabs button[data-state=active] { background:white; color:#315736; box-shadow:0 2px 8px #263b1710; }
+.health-section-header { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:24px; }
+.health-section-header .eyebrow { margin-bottom:5px; }
+.health-section-header h2 { font-size:25px; font-weight:700; letter-spacing:-.035em; overflow-wrap:anywhere; }
+.health-add { font-size:14px; min-height:44px; height:auto; padding:10px 14px; border-radius:12px; white-space:normal; }
+.weight-panel,.vaccination-panel { background:white; border:1px solid #dfe6d8; border-radius:24px; padding:27px; }
+.weight-summary { display:flex; align-items:center; justify-content:space-between; gap:20px; padding-bottom:25px; margin-bottom:20px; border-bottom:1px solid #e8eddf; }
+.weight-current>span { color:#758369; font-size:14px; }
+.weight-current>strong { display:block; font-size:48px; line-height:1.25; letter-spacing:-.05em; color:#284d31; font-weight:800; }
+.weight-current strong small { font-size:20px; letter-spacing:0; font-weight:400; color:#7c896f; }
+.weight-current p { color:#7c886f; font-size:14px; margin:5px 0 0; }
+.weight-change { display:flex; align-items:center; gap:11px; padding:16px 20px; border-radius:17px; background:#f1f5e9; color:#657e4c; }
+.weight-change strong { display:block; font-size:20px; line-height:1.3; }
+.weight-change small { display:block; font-size:14px; margin-top:4px; line-height:1.5; }
+.weight-change.up { background:#fff2e7; color:#b85b29; }
+.weight-change.down { background:#ebf4fa; color:#477b9e; }
+.weight-change.stable strong { font-size:16px; }
+.weight-periods { display:flex; gap:8px; margin-bottom:16px; overflow-x:auto; padding:3px; margin-left:-3px; scrollbar-width:none; }
+.weight-periods button { padding:10px 16px; min-height:43px; background:white; border:1px solid #dce4d1; border-radius:100px; color:#718364; font-size:14px; font-weight:600; flex-shrink:0; }
+.weight-periods button.selected { background:#325637; color:white; border-color:#325637; }
+.weight-dates { display:flex; align-items:center; gap:13px; padding:14px 0 20px; }
+.weight-dates label { display:flex; align-items:center; gap:10px; min-width:0; color:#6c7d5f; font-size:14px; }
+.weight-dates input { border:1px solid #dce5d2; border-radius:10px; background:#fafcf7; font-family:inherit; font-size:16px; padding:9px 10px; height:44px; min-width:0; color:#405e32; }
+.weight-dates>span { color:#92a27e; }
+.weight-figure { margin:0; padding-top:10px; }
+.chart-unit { display:block; color:#7a886b; font-size:12px; margin-bottom:1px; }
+.weight-chart { width:100%; height:280px; min-height:280px; min-width:0; aspect-ratio:auto; font-size:12px; }
+.weight-tooltip { font-size:14px; padding:13px; border-radius:13px; }
+.weight-figure figcaption { margin:17px 0 0; color:#728360; font-size:14px; line-height:1.6; text-align:center; }
+.weight-records { border-top:1px solid #e4ebd9; margin-top:22px; padding-top:14px; }
+.weight-records summary { min-height:44px; font-size:14px; font-weight:700; color:#587b40; cursor:pointer; padding:12px 0; }
+.weight-records table { font-size:14px; }
+.weight-records p { font-size:12px; color:#7e8b70; line-height:1.6; margin:12px 0 0; }
+.health-empty { min-height:230px; border:1px dashed #dce6d1; background:#fafcf5; border-radius:18px; margin-top:15px; }
+.health-empty [data-slot=empty-description] { font-size:16px; line-height:1.6; }
+.health-empty [data-slot=empty-title] { font-size:22px; font-weight:700; letter-spacing:-.03em; }
+.vaccine-summary { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:13px; padding-bottom:23px; border-bottom:1px solid #e7ecdf; margin-bottom:25px; }
+.vaccine-summary>div { display:flex; flex-direction:column; align-items:flex-start; padding:18px; border:1px solid #e5ebdc; border-radius:17px; background:#f8faf3; }
+.vaccine-summary strong { font-size:26px; font-weight:800; letter-spacing:-.02em; color:#345c36; margin:12px 0 5px; overflow-wrap:anywhere; }
+.vaccine-summary div>span:last-child { color:#738563; font-size:14px; line-height:1.5; }
+.vaccine-summary .vaccine-overdue-summary { background:#fff8f0; border-color:#f0dcc3; }
+.vaccine-summary .vaccine-overdue-summary strong { color:#b36a33; }
+.vaccine-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.vaccine-card { border:1px solid #dce6d3; border-radius:20px; padding:21px; background:white; }
+.vaccine-card.overdue,.vaccine-card.today { border-color:#edccb0; }
+.vaccine-card-top { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px; flex-wrap:wrap; }
+.vaccine-shield { display:grid; place-items:center; width:44px; height:44px; border-radius:15px; background:#eaf2e1; color:#5d8240; }
+.vaccine-shield svg { width:24px; height:24px; }
+.vaccine-status { padding:6px 9px; border-radius:9px; font-size:14px; font-weight:600; background:#edf5e5; color:#537d37; line-height:1.45; }
+.vaccine-status.overdue,.vaccine-status.today { background:#fff0e1; color:#a65622; }
+.vaccine-status.none { color:#76836c; background:#f1f3ed; }
+.vaccine-card h3 { font-size:23px; font-weight:800; letter-spacing:-.035em; margin-bottom:18px; overflow-wrap:anywhere; }
+.vaccine-dates { display:grid; gap:15px; }
+.vaccine-dates>div { display:flex; gap:10px; color:#7c8c6b; align-items:flex-start; font-size:14px; }
+.vaccine-dates svg { margin-top:2px; }
+.vaccine-dates strong { display:block; color:#395b2a; font-size:16px; font-weight:600; margin-top:4px; }
+.vaccine-timeline { list-style:none; margin:0; padding:0; }
+.vaccine-timeline li { position:relative; display:flex; gap:15px; padding:0 0 25px; }
+.vaccine-timeline li:not(:last-child)::before { content:""; position:absolute; width:1px; left:14px; top:25px; bottom:0; background:#d3e1c3; }
+.timeline-marker { width:29px; height:29px; border-radius:50%; border:1px solid #c8dcb4; display:grid; place-items:center; color:#6a8f44; background:#f1f7e8; flex-shrink:0; }
+.vaccine-timeline time { display:block; color:#7c8c6b; font-size:14px; margin:2px 0 5px; }
+.vaccine-timeline strong { display:block; font-size:17px; color:#3a5b2e; overflow-wrap:anywhere; }
+.vaccine-timeline div>span { display:block; font-size:14px; color:#7c8b6e; margin-top:4px; }
+.health-caption { font-size:14px; color:#7b8a6d; line-height:1.6; border-top:1px solid #e5ebdc; padding-top:19px; margin-top:4px; }
+.reminder-section { display:block; }
+.reminder-section .care-list { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.public-tag-page { width:100%; max-width:540px; min-height:100dvh; margin:auto; padding:26px 20px 40px; }
+.tag-brand { display:flex; justify-content:center; align-items:center; gap:9px; font-size:16px; font-weight:700; color:#6c8059; margin-bottom:23px; }
+.tag-brand svg { color:#e95b27; width:24px; height:24px; }
+.public-tag-card { border:1px solid #dce6d4; border-radius:27px; background:white; overflow:hidden; box-shadow:0 12px 45px #37521d0b; }
+.public-tag-photo { height:290px; position:relative; background:#edf3e4; display:grid; place-items:center; color:#9cb881; }
+.public-tag-photo>svg { width:95px; height:95px; }
+.public-tag-photo>img { width:100%; height:100%; object-fit:cover; }
+.public-tag-photo>span { position:absolute; display:flex; align-items:center; gap:6px; bottom:17px; left:20px; padding:8px 12px; border-radius:100px; color:#4c6e35; background:#fffffff0; font-size:14px; font-weight:600; }
+.public-tag-body { padding:27px; }
+.public-tag-body h1 { overflow-wrap:anywhere; }
+.public-pet-description { font-size:16px; color:#7e8d6f; margin:10px 0 23px; }
+.public-guardian { display:flex; gap:14px; align-items:center; padding:19px 0; border-top:1px solid #e5ecdb; border-bottom:1px solid #e5ecdb; margin-bottom:22px; }
+.public-guardian>div { min-width:0; }
+.public-guardian div>span { display:block; color:#7b8b6c; font-size:14px; margin-bottom:4px; }
+.public-guardian h2 { font-size:24px; font-weight:700; line-height:1.3; overflow-wrap:anywhere; }
+.public-contact-list { display:grid; gap:12px; }
+.public-contact-button { display:flex; align-items:center; justify-content:center; gap:12px; padding:15px 18px; min-height:56px; background:#df5521; color:white; border-radius:15px; font-size:16px; text-decoration:none; line-height:1.45; }
+.public-contact-button strong { display:block; font-size:16px; }
+.public-contact-button small { display:block; font-size:14px; margin-top:2px; overflow-wrap:anywhere; }
+.secondary-contact { color:#3f682b; background:#edf5e5; border:1px solid #d9e7c9; }
+.public-tag-note { display:flex; align-items:flex-start; gap:8px; margin:21px 0 0; color:#7d8c6d; font-size:14px; line-height:1.6; }
+.public-tag-note svg { margin-top:3px; }
+.tag-no-contact { color:#718761; background:#f3f8ec; border-radius:13px; padding:14px; font-size:16px; line-height:1.6; }
+.tag-home-link { display:block; text-align:center; color:#739256; font-size:14px; text-decoration:underline; text-underline-offset:4px; padding:22px; }
+.tag-unavailable { padding:32px 24px; margin-top:25px; }
+.tag-unavailable h1 { font-size:31px; }
+.tag-unavailable p { font-size:16px; line-height:1.6; margin:17px 0 24px; color:#7b8c6b; }
+@media(max-width:640px) {
+  .brand-header { min-width:0; }
+  .brand-header>div { min-width:0; }
+  .brand-header strong { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .brand-header .header-install { flex-shrink:0; }
+  .guardian-card { flex-wrap:wrap; padding:18px; gap:12px; }
+  .guardian-avatar { width:48px; height:48px; border-radius:16px; }
+  .guardian-card h2 { font-size:21px; }
+  .guardian-card .guardian-edit { width:100%; margin-top:2px; }
+  .guardian-card div>span { font-size:14px; }
+  .project-panel .section-heading h1 { font-size:31px; }
+  .project-panel .section-heading>.action-button { width:100%; }
+  .project-panel .section-heading { margin-bottom:24px; }
+  .health-pet-picker { margin-bottom:16px; }
+  .health-pet-picker [data-slot=select-trigger] { font-size:22px; }
+  .health-tabs { margin-bottom:17px; }
+  .weight-panel,.vaccination-panel { padding:20px 15px; border-radius:21px; }
+  .health-section-header { align-items:flex-start; flex-wrap:wrap; margin-bottom:23px; gap:14px; }
+  .health-section-header h2 { font-size:24px; }
+  .health-add { min-height:43px; width:100%; }
+  .weight-summary { align-items:flex-start; gap:14px; flex-wrap:wrap; padding-bottom:20px; }
+  .weight-current>strong { font-size:43px; }
+  .weight-change { padding:13px 15px; border-radius:14px; }
+  .weight-change strong { font-size:18px; }
+  .weight-change.stable strong { font-size:16px; }
+  .weight-summary .weight-change { flex:1; min-width:140px; align-self:center; }
+  .weight-periods { gap:7px; margin-right:-15px; padding-right:15px; }
+  .weight-periods button { padding:10px 13px; }
+  .weight-dates { gap:8px; align-items:flex-end; }
+  .weight-dates label { flex:1; flex-direction:column; align-items:flex-start; gap:6px; }
+  .weight-dates input { width:100%; font-size:16px; padding:9px 5px; }
+  .weight-dates>span { padding-bottom:10px; }
+  .weight-chart { height:250px; min-height:250px; }
+  .weight-figure figcaption { font-size:14px; }
+  .weight-records table { font-size:14px; }
+  .vaccine-summary { gap:10px; grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .vaccine-summary>div { padding:14px 12px; border-radius:14px; }
+  .vaccine-summary strong { font-size:24px; }
+  .vaccine-summary .vaccine-overdue-summary { grid-column:1/-1; flex-direction:row; gap:10px; align-items:center; }
+  .vaccine-summary .vaccine-overdue-summary strong { margin:0; }
+  .vaccine-grid { grid-template-columns:1fr; gap:13px; }
+  .vaccine-card { padding:20px 17px; }
+  .vaccine-card h3 { font-size:23px; }
+  .reminder-section .care-list { grid-template-columns:1fr; }
+  .sharing-options { padding:15px; }
+  .tag-settings .tag-buttons .action-button { padding:12px 10px; font-size:14px; }
+  .public-tag-page { padding:21px 16px 20px; }
+  .public-tag-photo { height:270px; }
+  .public-tag-body { padding:25px 21px; }
+  .public-guardian h2 { font-size:23px; }
+  .public-contact-button span { min-width:0; }
+}
+@media(max-width:359px) {
+  .weight-summary { flex-direction:column; align-items:stretch; }
+  .weight-summary .weight-change { align-self:stretch; }
+  .weight-dates { flex-wrap:wrap; }
+  .weight-dates label { flex-basis:100%; }
+  .weight-dates>span { display:none; }
+  .vaccine-summary { grid-template-columns:1fr; }
+  .public-tag-body { padding:23px 17px; }
+}
